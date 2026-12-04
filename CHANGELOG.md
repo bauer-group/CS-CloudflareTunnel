@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.1.31](https://github.com/bauer-group/CS-CloudflareTunnel/compare/v0.1.30...v0.1.31) (2026-12-04)
+
+### 🔧 Maintenance
+
+* **deps:** update base image cloudflared [skip ci] ([90869ef](https://github.com/bauer-group/CS-CloudflareTunnel/commit/90869efbebb3a4bd3cfe6b436bc21a50105016d0))
+* update Dockerfile version to 0.1.30 ([465ca21](https://github.com/bauer-group/CS-CloudflareTunnel/commit/465ca214e64b18607a39288e23a3d42a8158138c))
+
 ## [0.1.30](https://github.com/bauer-group/CS-CloudflareTunnel/compare/v0.1.29...v0.1.30) (2026-11-24)
 
 ### 🔧 Maintenance
