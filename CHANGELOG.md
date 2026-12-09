@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.1.32](https://github.com/bauer-group/CS-CloudflareTunnel/compare/v0.1.31...v0.1.32) (2026-12-09)
+
+### 🔧 Maintenance
+
+* **deps:** update base image golang-alpine [skip ci] ([cef4ef2](https://github.com/bauer-group/CS-CloudflareTunnel/commit/cef4ef26c67ff331ea1987089840df0d79278b31))
+* update Dockerfile version to 0.1.31 ([239151a](https://github.com/bauer-group/CS-CloudflareTunnel/commit/239151a887043179a1b2d8ff64e947ed57b6c630))
+
 ## [0.1.31](https://github.com/bauer-group/CS-CloudflareTunnel/compare/v0.1.30...v0.1.31) (2026-12-04)
 
 ### 🔧 Maintenance
